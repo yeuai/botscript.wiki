@@ -1,8 +1,6 @@
 ***
-**Introduction** — [[Triggers]] – [[Replies]] — [[Conversations]] — [[Topics]] — [[Plugins and Services]]
+**Introduction** — [[Overview]] — [[Triggers]] – [[Replies]] — [[Conversations]] — [[Topics]] — [[Plugins and Services]]
 ***
-
-This page is an overview about how to create your own chatbot personalities using the BotScript language.
 
 # Introduction
 
@@ -32,4 +30,4 @@ If you're looking to create complex conversations with natural dialogue and diff
 
 
 ***
-Continue to [[Triggers]]
+Continue to [[Overview]]
