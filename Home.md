@@ -2,6 +2,8 @@
 **Introduction** — [[Triggers]] – [[Replies]] — [[Conversations]] — [[Topics]] — [[Plugins and Services]]
 ***
 
+This page is an overview about how to create your own chatbot personalities using the BotScript language.
+
 # Introduction
 
 ## What is BotScript?
