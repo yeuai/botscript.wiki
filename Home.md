@@ -19,6 +19,25 @@ If you're looking to create complex conversations with natural dialogue and diff
 * [ ] Message pipeline with NLP support
 * [ ] Extensible plugin architecture to call your own APIs or do your own NLP if you want to!
 
+## Installation
+
+The installation using NPM:
+
+> npm install -g @yeuai/botscript
+
+either run the cli:
+
+> $ botscript
+
+or use it in your code:
+
+```js
+const BotScript = require('@yeuai/botscript')
+const bot = new BotScript()
+bot.parse('> * \n < yes?\n')
+bot.reply('hello')
+```
+
 ## Glossary
 
 * **Input**: the message sent by the user to the bot.
