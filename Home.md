@@ -54,8 +54,9 @@ General:
 Specification:
 
 * **Definition**: define bot variables, like: version, list, subsituation, ...
-* **Variables**: bot knowledge
-* **Parameters**: available in topic, a paramter is a scope variable
+* **Variable**: bot knowledge extracted in the converstation
+* **Question**: a definition need to be resoved
+* **Question**
 
 ***
 Continue to [[Overview]]
