@@ -45,7 +45,7 @@ General:
 * **Input**: the message sent by the user to the bot.
 * **Trigger**: a string that is matched against the user's input in order to work out how to respond.
 * **Reply**: a specific reply given by the bot under certain conditions.
-* **Interaction**: a block includes a trigger with one or more replies and any additional rules that tell the bot how to reply to a specific input.
+* **Dialogue**: a block includes a trigger with one or more replies and any additional rules that tell the bot how to reply to a specific input.
 * **Topic**: a way to logically group one or more interactions that are about a certain topic, such as football or swimming. All your conversations start within a topic. BotScript will continue to search topics until it finds a matching trigger and reply.
 * **Conversation**: a set of stories that will only match if a previous interaction in the conversation chain has already been matched.
 * **Request**: a query message send to dialog box that contains unresolved context and unfulfilled variables.
@@ -55,8 +55,11 @@ Specification:
 
 * **Definition**: define bot variables, like: version, list, subsituation, ...
 * **Variable**: bot knowledge extracted in the converstation
-* **Question**: a definition need to be resoved
-* **Question**
+* **Question**: parameter need to be resoved in dialogflow
+* **Dialogue**
+* **Dialogflow**
+* **Command**
+* **Service**
 
 ***
 Continue to [[Overview]]
