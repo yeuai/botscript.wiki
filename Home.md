@@ -14,10 +14,11 @@ If you're looking to create complex conversations with natural dialogue and diff
 
 ## Features
 
-* [ ] Document specification
-* [ ] Message pipeline with NLP support
-* [ ] Stateless dialog engine will parse message request, handle context then response back
-* [ ] Extensible plugin architecture to call your own APIs or do your own NLP if you want to!
+* [x] Document specification
+* [x] NLP support by extends pattern capability
+* [x] Stateless dialog engine will parse message request, handle context then response back
+* [x] Command-service architecture allows to call your own APIs!
+* [x] Built-in events and support conditional event.
 
 ## Installation
 
@@ -31,11 +32,11 @@ either run the cli:
 
 or use it in your code:
 
-```js
-const BotScript = require('@yeuai/botscript')
-const bot = new BotScript()
-bot.parse('> * \n < yes?\n')
-bot.reply('hello')
+```ts
+import {BotScript, Request} from '@yeuai/botscript';
+const bot = new BotScript();
+bot.parse('+ * \n - yes?\n');
+bot.handle(new Request('hello'));
 ```
 
 ## Glossary
@@ -57,7 +58,7 @@ Specification:
 * **Variable**: bot knowledge extracted in the converstation
 * **Question**: parameter need to be resoved in dialogflow
 * **Dialogue**
-* **Dialogflow**
+* **Flows**
 * **Command**
 * **Service**
 
