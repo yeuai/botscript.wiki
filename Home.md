@@ -24,9 +24,24 @@ If you're looking to create complex conversations with natural dialogue and diff
 
 The installation using NPM:
 
+<details>
+
+<summary>GitHub Package Registry</summary>
+
+This package is published on both the
+[GitHub Package Registry](https://github.com/features/package-registry) and the
+npm registry. To use the GPR, change the registry for the `@yeuai` scope
+before installing:
+
+```sh
+echo "@yeuai:registry=https://npm.pkg.github.com" >> .npmrc
+```
+
+</details>
+
 > npm install -g @yeuai/botscript
 
-either run the cli:
+then either run the cli:
 
 > $ botscript
 
