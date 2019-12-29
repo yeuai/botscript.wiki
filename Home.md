@@ -14,11 +14,12 @@ If you're looking to create complex conversations with natural dialogue and diff
 
 ## Features
 
-* [x] Document specification
-* [x] NLP support by extends pattern capability
+* [x] Document specification, bot language
+* [x] Dialogue management system with flows tracking
 * [x] Stateless dialog engine will parse message request, handle context then response back
+* [x] NLP support by extends the pattern capability
 * [x] Command-service architecture allows to call your own APIs!
-* [x] Built-in events and support conditional event.
+* [x] Built-in events and support custom conditional event.
 
 ## Installation
 
@@ -76,6 +77,7 @@ Specification:
 * **Flows**
 * **Command**
 * **Service**
+* **Plugin**
 
 ***
 Continue to [[Overview]]
