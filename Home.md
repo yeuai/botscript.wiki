@@ -40,13 +40,9 @@ echo "@yeuai:registry=https://npm.pkg.github.com" >> .npmrc
 
 </details>
 
-> npm install -g @yeuai/botscript
+> npm install @yeuai/botscript
 
-then either run the cli:
-
-> $ botscript
-
-or use it in your code:
+then use it in your code:
 
 ```ts
 import {BotScript, Request} from '@yeuai/botscript';
