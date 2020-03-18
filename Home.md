@@ -12,7 +12,7 @@ BotScript is a text-based scripting language and bot engine for creating human-l
 
 If you're looking to create complex conversations with natural dialogue and different topics, BotScript is for you!
 
-## Features
+## Main Features
 
 * [x] Document specification, bot language
 * [x] Dialogue management system with flows tracking
@@ -20,6 +20,7 @@ If you're looking to create complex conversations with natural dialogue and diff
 * [x] NLP support by extends the pattern capability
 * [x] Command-service architecture allows to call your own APIs!
 * [x] Built-in events and support custom conditional event.
+* [x] Plugin pipeline for pre or post-processing of message
 
 ## Installation
 
