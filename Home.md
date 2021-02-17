@@ -49,7 +49,7 @@ then use it in your code:
 import {BotScript, Request} from '@yeuai/botscript';
 const bot = new BotScript();
 bot.parse('+ * \n - yes?\n');
-bot.handle(new Request('hello'));
+bot.handleAsync(new Request('hello'));
 ```
 
 ## Glossary
